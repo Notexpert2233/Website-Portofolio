@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - ERIANSYAH</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-user"></i> Portfolio
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="hero-container">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="gradient-text">Hi, I'm</span> <br>
+                <span class="name-text">ERIANSYAH</span>
+            </h1>
+            <p class="hero-subtitle">Sarjana Terapan Arsitektur</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">Lihat Projects</a>
+                <a href="#contact" class="btn btn-secondary">Hubungi Saya</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="floating-card">
+                <img src="images/profile-hero.jpeg" alt="ERIANSYAH" class="hero-profile-img">
+            </div>
+        </div>
+    </div>
+    <div class="scroll-indicator">
+        <i class="fas fa-chevron-down"></i>
+    </div>
+</section>
+
+    <!-- About Section -->
+<section id="about" class="about">
+    <div class="container">
+        <h2 class="section-title">Tentang Saya</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Lulusan diploma empat arsitektur yang memiliki komitmenuntuk mengembangkan keterampilan teknis dan kreatif dalam bidang arsitektur di dunia kerja. Dengan latar belakang pendidikan yang mencakup desain dan perencanaan, saya memiliki minat terhadap dunia perencanaan dan pembangunan, dengan fokus pada penciptaan ruang yang estetik dan fungsional.</p>
+                <div class="stats">
+                    <!-- stats content sama -->
+                </div>
+            </div>
+            <div class="about-image">
+                <div class="profile-pic">
+                    <img src="images/profile-about.png" alt="Eriansyah" class="profile-img">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fas fa-user"></i> Software Proficiency</h3>
+                    <div class="skill-bars">
+                        <div class="skill-bar">
+                            <span>Archicad</span>
+                            <div class="progress" data-width="90%"></div>
+                        </div>
+                        <div class="skill-bar">
+                            <span>Autocad</span>
+                            <div class="progress" data-width="70%"></div>
+                        </div>
+                        <div class="skill-bar">
+                            <span>Sketchup</span>
+                            <div class="progress" data-width="80%"></div>
+                        </div>
+                        <div class="skill-bar">
+                            <span>Sap2000</span>
+                            <div class="progress" data-width="65%"></div>
+                        </div>
+                        <div class="skill-bar">
+                            <span>Enscape</span>
+                            <div class="progress" data-width="90%"></div>
+                        </div>
+                        <div class="skill-bar">
+                            <span>Lumion</span>
+                            <div class="progress" data-width="90%"></div>
+                        </div>
+                        <div class="skill-bar">
+                            <span>V-ray</span>
+                            <div class="progress" data-width="50%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-server"></i> Backend</h3>
+                    <div class="skill-bars">
+                        <div class="skill-bar">
+                            <span>Node.js</span>
+                            <div class="progress" data-width="80%"></div>
+                        </div>
+                        <div class="skill-bar">
+                            <span>Python</span>
+                            <div class="progress" data-width="75%"></div>
+                        </div>
+                        <div class="skill-bar">
+                            <span>PHP</span>
+                            <div class="progress" data-width="70%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Project Terbaik</h2>
+            <div class="projects-grid">
+<div class="project-card">
+    <div class="project-image">
+        <img src="images/project1.jpeg" alt="Proyek Pasar" class="project-img">
+    </div>
+    <div class="project-content">
+        <h3>PERENCANAAN DAN PERANCANGAN</h3>
+        <p>PASAR RAYA JUNGKAT</p>
+        <div class="project-tech">
+            <span>Archicad</span><span>Lumion</span><span>Sap2000</span>
+        </div>
+        <div class="project-links">
+            <a href="#" target="_blank" class="link-btn">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="https://heyzine.com/flip-book/0831a9c2cd.html" target="_blank" class="link-btn">
+                <i class="fas fa-external-link-alt"></i>
+            </a>
+        </div>
+    </div>
+</div>
+<div class="project-card">
+    <div class="project-image">
+        <img src="images/project2.png" alt="Apartment&mall" class="project-img">
+    </div>
+    <div class="project-content">
+        <h3>Perencanaan Dan Perancangan</h3>
+        <p>Mix Building Mall & Apartment Kota Pontianak</p>
+        <div class="project-tech">
+            <span>Sap2000</span><span>Archicad</span><span>Lumion</span>
+        </div>
+        <div class="project-links">
+            <a href="#" target="_blank" class="link-btn">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="#" target="_blank" class="link-btn">
+                <i class="fas fa-external-link-alt"></i>
+            </a>
+        </div>
+    </div>
+</div>
+<div class="project-card">
+    <div class="project-image">
+        <img src="images/project3.jpeg" alt="Rumah 3 lantai" class="project-img">
+    </div>
+    <div class="project-content">
+        <h3>Perencanaan Dan Perancangan</h3>
+        <p>Rumah Hunian 3 Lantai</p>
+        <div class="project-tech">
+            <span>Sketchup</span><span>Autocad</span><span>Render By Banana</span>
+        </div>
+        <div class="project-links">
+            <a href="#" target="_blank" class="link-btn">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="#" target="_blank" class="link-btn">
+                <i class="fas fa-external-link-alt"></i>
+            </a>
+        </div>
+    </div>
+</div>
+<div class="project-card">
+    <div class="project-image">
+        <img src="images/project4.jpeg" alt="Rumah 3 lantai" class="project-img">
+    </div>
+    <div class="project-content">
+        <h3>Perencanaan Dan Perancangan</h3>
+        <p>Rumah Hunian 3 Lantai</p>
+        <div class="project-tech">
+            <span>Sketchup</span><span>Autocad</span><span>Render By Banana</span>
+        </div>
+        <div class="project-links">
+            <a href="#" target="_blank" class="link-btn">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="#" target="_blank" class="link-btn">
+                <i class="fas fa-external-link-alt"></i>
+            </a>
+        </div>
+    </div>
+</div>
+<div class="project-card">
+    <div class="project-image">
+        <img src="images/project5.jpeg" alt="Rumah 2 lantai" class="project-img">
+    </div>
+    <div class="project-content">
+        <h3>Perencanaan Dan Perancangan</h3>
+        <p>Rumah Hunian 2 Lantai</p>
+        <div class="project-tech">
+            <span>Sketchup</span><span>Autocad</span><span>Render By Banana</span>
+        </div>
+        <div class="project-links">
+            <a href="#" target="_blank" class="link-btn">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="#" target="_blank" class="link-btn">
+                <i class="fas fa-external-link-alt"></i>
+            </a>
+        </div>
+    </div>
+</div>
+<div class="project-card">
+    <div class="project-image">
+        <img src="images/project6.jpeg" alt="SMAN N 2 PONTIANAK" class="project-img">
+    </div>
+    <div class="project-content">
+        <h3>Perencanaan Dan Perancangan</h3>
+        <p>SMA N 2 PONTIANAK</p>
+        <div class="project-tech">
+            <span>Archicad</span><span>Enscape</span><span>Autocad</span>
+        </div>
+        <div class="project-links">
+            <a href="#" target="_blank" class="link-btn">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="https://heyzine.com/flip-book/4fe2f446ae.html" target="_blank" class="link-btn">
+                <i class="fas fa-external-link-alt"></i>
+            </a>
+        </div>
+    </div>
+</div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Hubungi Saya</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email</h3>
+                        <p>zaenario@gmail.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-telegram"></i>
+                        <h3>Telegram</h3>
+                        <p>@Lazarus991</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Location</h3>
+                        <p>Pontianak, Indonesia</p>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Nama Anda" required>
+                    <input type="email" placeholder="Email Anda" required>
+                    <textarea placeholder="Pesan Anda" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 ERIANSYAH. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="https://github.com/BDZznxx"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/eriansyah-a3680a320"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://x.com/goschool455798?s=21"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.instagram.com/4l3rn0991_?igsh=YTliY2xjcDB6aXVm&utm_source=qr"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
